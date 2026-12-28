@@ -30,7 +30,18 @@ Install uv and run `uv sync` from the project root.
 
 ## Intermediate Examples (11–20)
 
-Coming soon.
+| Example | Function | Purpose |
+|---|---|---|
+| 11 | os.mkdir() | Create a single directory |
+| 12 | os.rename() | Rename a file or directory |
+| 13 | os.remove() | Delete a file |
+| 14 | os.rmdir() | Remove an empty directory |
+| 15 | os.path.getsize() | Retrieve file size |
+| 16 | os.path.getmtime() | Retrieve modification timestamp |
+| 17 | os.stat() | Retrieve file metadata |
+| 18 | os.chdir() | Change the working directory |
+| 19 | os.environ | Manage process environment variables |
+| 20 | os.walk() | Traverse directories recursively |
 
 ## Practical Examples (21–30)
 

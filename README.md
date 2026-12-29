@@ -45,4 +45,30 @@ Install uv and run `uv sync` from the project root.
 
 ## Practical Examples (21–30)
 
-Coming soon.
+| # | Example | Purpose |
+|---|---|---|
+| 21 | Find Python files | Recursively locate Python files |
+| 22 | Count files | Count files matching an extension |
+| 23 | Total file size | Calculate combined file sizes |
+| 24 | Largest file | Identify the largest Python file |
+| 25 | Extension count | Count files by extension using a dictionary |
+| 26 | Scan directory | Retrieve directory entry information |
+| 27 | Relative paths | Convert absolute paths to relative paths |
+| 28 | Home directory | Construct portable user-specific paths |
+| 29 | System information | Retrieve CPU count, process ID and OS family |
+| 30 | Directory audit | Combine file traversal, counting and size analysis |
+
+## Key Takeaways
+
+- The os module allows Python programs to interact with the operating system.
+- Absolute and relative paths help locate and manage files.
+- os.walk() allows recursive traversal of directories.
+- Dictionaries can store and update multiple counters.
+- Functions return values that can become inputs for other functions.
+- Loops repeat operations, while conditions control which operations execute.
+- Attributes retrieve information, while methods perform operations.
+- Combining smaller operations allows us to build practical automation tools.
+
+## Project Status
+
+Completed: 30/30 examples.
